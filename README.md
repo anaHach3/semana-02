@@ -4,8 +4,6 @@ Entregável 2 de **Desenvolvimento de Interfaces Dinâmicas e Reativas**, feito 
 
 **Maré UI** é uma pequena biblioteca de componentes (`Button`, `Badge`, `Input`, `Card` e `Alert`) feita com **Tailwind CSS**. As variações de cada componente são escolhidas por props.
 
-> **Trabalho em dupla:** este entregável é complementar ao de **Gabriel Januth Souza**. Como o professor pediu, fizemos a atividade em dupla e cada um construiu a própria versão, com tema, dados e identidade visual diferentes (aqui, tudo em turquesa).
-
 ## Como rodar
 
 ```bash
